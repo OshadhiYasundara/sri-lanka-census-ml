@@ -5,43 +5,6 @@
 
 ---
 
-## 📁 Project Structure
-
-```
-sri_lanka_census_ml/
-│
-├── data/
-│   ├── census_gn.csv          ← Your raw CSV goes here
-│   └── census_clean.csv       ← Auto-generated after preprocessing
-│
-├── src/
-│   ├── preprocess.py          ← Feature engineering
-│   └── train_evaluate.py      ← Model training, evaluation, SHAP, PDP
-│
-├── models/
-│   ├── xgb_model.pkl          ← Trained model (auto-generated)
-│   ├── explainer.pkl          ← SHAP explainer (auto-generated)
-│   ├── feature_cols.json      ← Feature list (auto-generated)
-│   └── metrics.json           ← Evaluation metrics (auto-generated)
-│
-├── app/
-│   └── streamlit_app.py       ← Interactive web application
-│
-├── reports/
-│   └── figures/               ← All plots saved here (auto-generated)
-│       ├── predictions_test.png
-│       ├── shap_beeswarm.png
-│       ├── shap_bar.png
-│       ├── shap_dependence_top.png
-│       ├── feature_importance.png
-│       └── partial_dependence.png
-│
-├── requirements.txt
-└── README.md
-```
-
----
-
 ## 🚀 Setup Instructions
 
 ### Step 1 — Python Environment
@@ -155,21 +118,3 @@ Department of Social Services and Ministry of Health.
 5. **Partial Dependence Plots (PDP)** — marginal effect of each feature
 
 ---
-
-## 🎬 Demo Video
-
-Record a 3–5 minute video showing:
-1. Brief intro to the problem
-2. Walk through the Streamlit app (all 5 pages)
-3. Show a live prediction with SHAP explanation
-4. Briefly mention training metrics
-
----
-
-## ⚠️ Ethical Considerations
-
-- Dataset is from the **Department of Census and Statistics, Sri Lanka** (public data)
-- No personal or individually identifiable data is used
-- Predictions are at the aggregate GN Division level only
-- Model bias may exist for small GN Divisions (low sample reliability)
-- Not intended for any discriminatory resource denial — only for positive allocation

@@ -1,0 +1,30 @@
+{
+  "train": {
+    "RMSE": 0.5078,
+    "MAE": 0.2872,
+    "R2": 0.996,
+    "MAPE": 1.067
+  },
+  "val": {
+    "RMSE": 0.6095,
+    "MAE": 0.3418,
+    "R2": 0.9941,
+    "MAPE": 1.3289
+  },
+  "test": {
+    "RMSE": 0.5844,
+    "MAE": 0.3311,
+    "R2": 0.9944,
+    "MAPE": 1.237
+  },
+  "best_params": {
+    "subsample": 0.9,
+    "reg_lambda": 2,
+    "reg_alpha": 0,
+    "n_estimators": 600,
+    "min_child_weight": 1,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.7
+  }
+}
